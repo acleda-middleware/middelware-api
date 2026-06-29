@@ -1,3 +1,13 @@
 spring:
   application:
     name: middleware
+
+api:
+  mpwt:
+    base-url: https://uat-api-app.mpwt.gov.kh/api/mini-app/acleda
+    auth-token: Bearer UAT-MiniApp1r9scnHvXGwMuLMjesJmjuja7wPM4flckQBmAZNspQmoyMBqLJw5jgikv60l1izP
+
+logging:
+  level:
+    root: INFO
+    com.api.doc.middleware: DEBUG
